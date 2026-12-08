@@ -39,7 +39,9 @@ source:
   patches:
     - patches/0001-Shared-libraries-on-windows.patch
 build:
-  number: 5
+  number: 6
+  # last kaldi version here doesn't support CUDA 13 yet
+  skip: true  # [(cuda_compiler_version or "").startswith("13")]
 
 requirements:
   build:
